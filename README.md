@@ -15,6 +15,7 @@ You need Windows 10 or 11, and Steam installed and signed in. [SteamGridDB](http
 - Changes your covers and backgrounds every few hours and when you log in, even with the app closed
 - Never repeats the last 2 images, and favors ones you haven't seen in a while
 - Shuffles covers, backgrounds or everything whenever you want
+- Playlists: group a game's images and only shuffle those
 - Lets you pause, skip, remove or pick images for each game, and undo
 - Comes in light and dark, with 13 accent colors
 - Keeps your images in `C:\SteamCustomBanners`, and leaves them there if you uninstall and choose to keep them
@@ -25,7 +26,7 @@ See what's new in each version on the [releases page](https://github.com/artresh
 
 The app looks here on GitHub once a day while it's open and shows an **Update** button when there's a new version. Nothing installs until you click it. You can turn this off in Settings.
 
-Shuffler doesn't collect or send any information.
+Shuffler doesn't collect any information. If you turn on **Find art (beta)** in Settings, it looks up your games on [SteamGridDB](https://www.steamgriddb.com) using your own key, which is stored only on your PC.
 
 ---
 
