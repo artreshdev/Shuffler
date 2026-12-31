@@ -4,8 +4,8 @@ Automatically shuffles custom covers and backgrounds for your Steam library on W
 
 ## Install
 
-1. Download [Shuffler-Setup.bat](https://github.com/artreshdev/Shuffler/raw/main/Shuffler-Setup.bat) (right-click, **Save link as**).
-2. Double-click it. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
+1. [Download Shuffler](https://github.com/artreshdev/Shuffler/releases/latest/download/Shuffler-Setup.bat).
+2. Double-click `Shuffler-Setup.bat`. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
 3. Shuffler opens by itself. Drop images onto a game: tall ones become covers, wide ones become backgrounds.
 
 You need Windows 10 or 11, and Steam installed and signed in. [SteamGridDB](https://www.steamgriddb.com) has art for most games.
@@ -20,7 +20,9 @@ You need Windows 10 or 11, and Steam installed and signed in. [SteamGridDB](http
 
 ## Updates
 
-The app looks at this page once a day while it's open and shows an **Update** button when there's a new version. Nothing installs until you click it. You can turn this off in Settings.
+See what's new in each version on the [releases page](https://github.com/artreshdev/Shuffler/releases).
+
+The app looks here on GitHub once a day while it's open and shows an **Update** button when there's a new version. Nothing installs until you click it. You can turn this off in Settings.
 
 Shuffler doesn't collect or send any information.
 
