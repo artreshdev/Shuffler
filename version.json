@@ -1,5 +1,5 @@
 {
-  "version": "1.3.2",
-  "notes": "Find art now marks every upload of an image you already have, including ones from other people, even after you leave the page or add something new.",
-  "sha256": "394666fd28f03349d9f9fa26f1236021fdf5bcccf75977fca58f1d0850a7b0ee"
+  "version": "1.3.3",
+  "notes": "Find art only hides art tagged Adult Content. If you turn that art on in Settings, it comes after everything else.",
+  "sha256": "e02851fbc962f2ed8a233f89e997c4e2fc79c723ad00621eefa9875f7a950273"
 }
